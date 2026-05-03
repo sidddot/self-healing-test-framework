@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Self Healing Test Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="Smoke Tests(failed)" verbose="0">
+    <groups>
+      <run>
+        <include name="smoke"/>
+        <include name="smoke"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="tests.CartTest">
+        <methods>
+          <include name="testFullCheckoutFlow"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- tests.CartTest -->
+    </classes>
+  </test> <!-- Smoke Tests(failed) -->
+  <test thread-count="5" name="Regression Tests(failed)" verbose="0">
+    <groups>
+      <run>
+        <include name="smoke"/>
+        <include name="smoke"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="tests.CartTest">
+        <methods>
+          <include name="testFullCheckoutFlow"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- tests.CartTest -->
+    </classes>
+  </test> <!-- Regression Tests(failed) -->
+</suite> <!-- Failed suite [Self Healing Test Suite] -->

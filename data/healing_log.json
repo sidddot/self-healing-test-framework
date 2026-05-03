@@ -1,0 +1,31 @@
+[ {
+  "page" : "login_page",
+  "element" : "login_button",
+  "original" : "#non-existent-id",
+  "healed" : "#login-button"
+}, {
+  "page" : "login_page",
+  "element" : "login_button",
+  "original" : "#non-existent-id",
+  "healed" : "#login-button"
+}, {
+  "page" : "login_page",
+  "element" : "login_button",
+  "original" : "#non-existent-id",
+  "healed" : ".login_container #login_button_container"
+}, {
+  "page" : "inventory_page",
+  "element" : "title",
+  "original" : ".title",
+  "healed" : ".login_container .login_logo, .login_container .login_box, .login_container .login_credentials_wrap  .login_container .login_logo:hover, .login_container .login_box, .login_container .login_credentials_wrap"
+}, {
+  "page" : "cart_page",
+  "element" : "checkout_button",
+  "original" : "#checkout",
+  "healed" : ".inventory_container > .inventory_list"
+}, {
+  "page" : "checkout_info_page",
+  "element" : "first_name",
+  "original" : "#first-name",
+  "healed" : ".inventory_item_img"
+} ]

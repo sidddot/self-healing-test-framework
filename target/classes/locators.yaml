@@ -1,0 +1,28 @@
+login_page:
+  username_field: "#user-name"
+  password_field: "#password"
+  login_button: "#login-button"
+  error_message: "[data-test='error']"
+
+inventory_page:
+  title: ".title"
+  add_to_cart_backpack: "#add-to-cart-sauce-labs-backpack"
+  cart_badge: ".shopping_cart_badge"
+  cart_link: ".shopping_cart_link"
+
+cart_page:
+  cart_item: ".cart_item"
+  checkout_button: "#checkout"
+  remove_button: "[id^='remove']"
+
+checkout_info_page:
+  first_name: "#first-name"
+  last_name: "#last-name"
+  postal_code: "#postal-code"
+  continue_button: "#continue"
+
+checkout_overview_page:
+  finish_button: "#finish"
+
+checkout_complete_page:
+  success_message: ".complete-header"
